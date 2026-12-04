@@ -9,7 +9,6 @@ import "bootstrap";
 // }
 // document.addEventListener('DOMContentLoaded', sayHello);
 
-
 function updateNavbar() {
   const currentPage = window.location.pathname.split("/").pop() || "index.html";
   console.log("Switched to page:", currentPage);
@@ -29,4 +28,4 @@ function updateNavbar() {
   });
 }
 
-document.addEventListener('DOMContentLoaded', updateNavbar);
+document.addEventListener("DOMContentLoaded", updateNavbar);

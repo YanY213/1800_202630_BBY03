@@ -286,7 +286,7 @@ capsuleList.addEventListener("click", function (event) {
   if (!isLocked) {
     const capsuleId = capsuleContent.dataset.capsuleId;
 
-    window.location.href = `/pages/open-capsule.html?id=${capsuleId}`;
+    window.location.href = `/pages/openCapsule.html?id=${capsuleId}`;
 
     return;
   }
