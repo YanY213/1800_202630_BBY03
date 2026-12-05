@@ -48,15 +48,32 @@ Once the application is running:
 
 ```
 1800_202630_BBY03/
+├── images/
+│   └── favicon.png
+├── pages/
+│   ├── create.html
+│   ├── home.html
+│   ├── openCapsule.html
+│   └── settings.html
 ├── src/
-│   ├── main.js
+│   ├── components/
+│   │   └── site-navbar.js
+│   ├── scripts/
+│   │   ├── create.js
+│   │   ├── home.js
+│   │   ├── openCapsule.js
+│   │   └── settings.js
+│   ├── authentication.js
+│   ├── firebaseConfig.js
+│   ├── loginSignup.js
+│   └── main.js
 ├── styles/
 │   └── style.css
-├── public/
-├── images/
 ├── index.html
+├── loginSignup.html
 ├── package.json
 ├── README.md
+└── skeleton.html
 ```
 
 ---
